@@ -1,0 +1,4 @@
+interface:
+  display_name: "数字CEO｜纪要与汇报评估"
+  short_description: "从管理层视角审阅会议纪要和上会汇报，给出有出处的判断和修改意见"
+  default_prompt: "用 $digital-ceo-review 审阅这份会议纪要或汇报材料，给出主要问题和具体修改建议。"
